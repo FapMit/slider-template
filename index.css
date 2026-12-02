@@ -1,0 +1,15 @@
+:root {
+  --text: #9ca3af;
+  --bg: #16171d;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+}
+
+body {
+  margin: 0;
+}
